@@ -1,0 +1,42 @@
+{
+  "name": "npm-jar-wrapper-maker",
+  "version": "1.0.0",
+  "description": "Create NPM wrappers for Java JARs with automatic JRE management",
+  "main": "lib/index.js",
+  "bin": {
+    "npm-jar-wrapper-maker": "bin/cli.js"
+  },
+  "files": [
+    "lib/",
+    "bin/",
+    "templates/"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "lint": "prettier --check .",
+    "format": "prettier --write ."
+  },
+  "keywords": [
+    "npm",
+    "jar",
+    "java",
+    "wrapper",
+    "cli",
+    "jre"
+  ],
+  "author": "",
+  "license": "Apache-2.0",
+  "dependencies": {
+    "decompress": "^4.2.1"
+  },
+  "devDependencies": {
+    "prettier": "^3.2.4"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": ""
+  }
+}
