@@ -1,5 +1,5 @@
 {
-  "name": "npm-jar-wrapper-maker",
+  "name": "@wiremock/npm-jar-wrapper-maker",
   "version": "1.0.0",
   "description": "Create NPM wrappers for Java JARs with automatic JRE management",
   "main": "lib/index.js",
@@ -22,9 +22,10 @@
     "java",
     "wrapper",
     "cli",
-    "jre"
+    "jre",
+    "wiremock"
   ],
-  "author": "",
+  "author": "WireMock Inc.",
   "license": "Apache-2.0",
   "dependencies": {
     "decompress": "^4.2.1"
@@ -37,6 +38,10 @@
   },
   "repository": {
     "type": "git",
-    "url": ""
+    "url": "git+https://github.com/wiremock/npm-jar-wrapper-maker.git"
+  },
+  "homepage": "https://github.com/wiremock/npm-jar-wrapper-maker#readme",
+  "bugs": {
+    "url": "https://github.com/wiremock/npm-jar-wrapper-maker/issues"
   }
 }
